@@ -1,0 +1,29 @@
+# Using openMINDS MATLAB to interact with the Knowledge Graph
+
+## Requirements
+- [openMINDS-MATLAB](https://github.com/openMetadataInitiative/openMINDS_MATLAB)
+- [EBRAINS_MATLAB](https://github.com/ehennestad/EBRAINS-MATLAB)
+- fairgraph
+- [ebrains-kg-core](https://pypi.org/project/ebrains-kg-core/)
+
+## Installation
+- Install openMINDS_MATLAB
+- Clone EBRAINS_MATLAB
+- Install `fairgraph` and `ebrains-kg-core` in MATLAB's python environment, for example using MatBox (matbox.py.pipInstall)
+Might need to restart matlab, if fairgraph complains that kg_core is not available.
+
+## Getting Started
+``` matlab
+kgCollection = ebrains.kg.KGCollection()
+
+% Retrieve an array of Persons:
+kgCollection.downloadRemoteInstances("Person")
+```
+
+Create a dataset collection
+``` matlab
+id = "4016ea85-aa19-470b-98b2-28448873ba03";
+id = "2b5e1b5d-68ac-49c2-9189-33277dd471ec";
+ds = ebrains.kg.DatasetCollection(id)
+```
+
