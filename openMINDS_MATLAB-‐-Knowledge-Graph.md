@@ -27,3 +27,5 @@ id = "2b5e1b5d-68ac-49c2-9189-33277dd471ec";
 ds = ebrains.kg.DatasetCollection(id)
 ```
 
+## Developer Notes
+When using fairgraph, make sure that `use_cache=false` if metadata is edited in KG
