@@ -14,6 +14,8 @@ Todo: Link to NANSEN setup tutorial and/or video
 
 ### 3a. Add metadata in NANSEN
 
+Todo: Link to Tutorial in NANSEN
+
 ### 3b. Add metadata in openMINDS_MATLAB_GUIDE
 
 ### 3c. Add metadata in EBRAINS Metadata Wizard
@@ -22,7 +24,11 @@ Todo: Link to NANSEN setup tutorial and/or video
 
 ### 4a. Create a data conversion pipeline in NANSEN
 
+Todo: Link to Tutorial in NANSEN
+
 ### 4b. Convert data programmatically using PyNWB, MatNWB and or NeuroConv
+
+Todo: Link to repositories
 
 ### 4c. Convert data using NWB Guide
 
