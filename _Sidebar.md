@@ -5,8 +5,8 @@
 
 # [Getting Started](GettingStarted)
 
-1. [Requirements](Requirements)
-1. [Installation](Installation)
+1. [Requirements](GettingStarted#Requirements)
+1. [Installation](GettingStarted#Installation)
 
 # [SHAREBrain Workflow](SHAREbrain-workflow)
 
