@@ -2,16 +2,11 @@
 
 # [SHAREBrain Workflow](SHAREbrain-workflow)
 
-## Request dataset curation
-
-## Create NANSEN project
-
-## Add metadata
-
-## Convert and standardise data
-
-## Organize data files in a BIDS-like manner
-
-## Upload data
+1. [Request dataset curation](Curation)
+1. [Create NANSEN project](NANSEN)
+1. [Add metadata](Metadata)
+1. [Convert and standardise data](Convert)
+1. [Organize data files in a BIDS-like manner](BIDS)
+1. [Upload data](Upload)
 
 # [OpenMINDS](openMINDS_MATLAB-‐-Knowledge-Graph)
