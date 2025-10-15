@@ -1,5 +1,13 @@
 # [Overview](Home)
 
+1. [Workflow Diagram](WorkflowDiagram)
+1. [Workflow Modules](WorkflowModules)
+
+# [Getting Started](GettingStarted)
+
+1. [Requirements](Requirements)
+1. [Installation](Installation)
+
 # [SHAREBrain Workflow](SHAREbrain-workflow)
 
 1. [Request dataset curation](Curation)
