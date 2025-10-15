@@ -1,6 +1,6 @@
 # [Overview](Home)
 
-# SHAREBrain Workflow
+# [SHAREBrain Workflow](SHAREbrain-workflow)
 
 ## Request dataset curation
 
@@ -13,3 +13,5 @@
 ## Organize data files in a BIDS-like manner
 
 ## Upload data
+
+# [OpenMINDS](openMINDS_MATLAB-‐-Knowledge-Graph)
