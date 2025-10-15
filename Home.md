@@ -14,19 +14,5 @@ SHAREbrain is a workflow aimed to help researchers prepare data and metadata in 
 5. [openMINDS-MATLAB-GUIDE](https://github.com/ehennestad/openMINDS-MATLAB-GUI) `branch: x/feature/008-update-table-viewer` 
 6. [EBRAINS_MATLAB](https://github.com/ehennestad/EBRAINS-MATLAB)
 
-## Getting Started
-
-### Requirements
-- MATLAB R2022b or later
-  - Image Processing Toolbox (NANSEN)
-  - Statistics Toolbox (NANSEN) 
-- Python 3.9 or later (Please refer to [this table](https://se.mathworks.com/support/requirements/python-compatibility.html) for an overview of versions compatible with your MATLAB release)
-
-### Installation
-Clone this repository and run:
-```matlab
-sharebrain_install
-```
-
 ## Acknowledgements
 Work in progress
