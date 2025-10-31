@@ -1,0 +1,1 @@
+Organize data files in a BIDS-like manner
