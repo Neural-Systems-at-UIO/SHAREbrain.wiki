@@ -32,6 +32,8 @@ Todo: Link to repositories
 
 ### 4c. Convert data using NWB Guide
 
+## BIDS
+
 ### 5. Organize data files in a BIDS-like manner
 
 ## Upload data
