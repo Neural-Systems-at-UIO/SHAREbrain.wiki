@@ -18,3 +18,7 @@
 1. [Upload data](Upload-data)
 
 # [OpenMINDS](openMINDS_MATLAB-‐-Knowledge-Graph)
+
+1. [Requirements](openMINDS_MATLAB-‐-Knowledge-Graph#requirements)
+1. [Installation](openMINDS_MATLAB-‐-Knowledge-Graph#installation)
+1. [Getting started](openMINDS_MATLAB-‐-Knowledge-Graph#getting-started)
