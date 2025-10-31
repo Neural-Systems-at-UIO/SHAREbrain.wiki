@@ -1,1 +1,1 @@
-6. Upload data to EBRAINS
+Upload data to EBRAINS
