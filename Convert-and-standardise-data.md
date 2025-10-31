@@ -31,4 +31,4 @@ Todo: Link to repositories
 
 # Convert data using NWB Guide
 
-Todo: 
+Todo: Link to NWB Guide
