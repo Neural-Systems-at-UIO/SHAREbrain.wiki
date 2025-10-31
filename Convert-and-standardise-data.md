@@ -1,4 +1,4 @@
-##  Create a data conversion pipeline in NANSEN
+#  Create a data conversion pipeline in NANSEN
 
 An updated step-by-step tutorial is available in [Google Docs](https://docs.google.com/document/d/1L-mNvQndJAmCoKHh_3m2bU1brHJnXJ_U9yFflwdR_RA/edit?usp=sharing).
 
@@ -25,8 +25,10 @@ An updated step-by-step tutorial is available in [Google Docs](https://docs.goog
 
 
 
-## Convert data programmatically using PyNWB, MatNWB and or NeuroConv
+# Convert data programmatically using PyNWB, MatNWB and or NeuroConv
 
 Todo: Link to repositories
 
-## Convert data using NWB Guide
+# Convert data using NWB Guide
+
+Todo: 
