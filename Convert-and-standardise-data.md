@@ -11,6 +11,12 @@ An updated step-by-step tutorial is available in [Google Docs](https://docs.goog
 1. Pick the variable
 1. Create New Variable
 
+### File Adapter 
+
+File adapters are used to read and convert variables. A NANSEN FileAdapater tutorial is located on
+https://github.com/VervaekeLab/NANSEN/wiki/File-Adapter-Tutorial
+
+
 ### Convert to NWB
 
 1. Go to Tools > Nwb > Configure NWB File
