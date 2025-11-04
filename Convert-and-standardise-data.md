@@ -13,7 +13,7 @@ An updated step-by-step tutorial is available in [Google Docs](https://docs.goog
 
 ### File Adapter 
 
-File adapters are used to read and convert variables. A NANSEN FileAdapater tutorial is located on
+File adapters are used to read and convert variables. A NANSEN FileAdapter tutorial is located on
 https://github.com/VervaekeLab/NANSEN/wiki/File-Adapter-Tutorial
 
 
