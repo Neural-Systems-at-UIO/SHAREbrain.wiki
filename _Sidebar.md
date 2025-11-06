@@ -1,7 +1,7 @@
 # [Overview](Home)
 
 1. [Workflow Diagram](Home#WorkflowDiagram)
-1. [Workflow steps](Home#WorkflowSteps)
+1. [Workflow steps](Home#workflow-steps)
 
 # [Getting Started](GettingStarted)
 
