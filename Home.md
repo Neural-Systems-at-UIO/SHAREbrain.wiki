@@ -6,13 +6,21 @@ SHAREbrain is a workflow aimed to help researchers prepare data and metadata in 
 ## Workflow Diagram
 <img width="1579" alt="SHAREbrain workflow" src="https://github.com/user-attachments/assets/f1d35783-3940-4357-b240-6a302257b47d">
 
-## Workflow Modules
-1. [NANSEN](https://github.com/VervaekeLab/NANSEN/tree/dev) `branch: dev`
-2. [NANSEN-SHAREbrain module](https://github.com/NansenModules/SHAREbrain)
-3. [NANSEN-NWB module](https://github.com/NansenModules/NANSEN-NWB)
-4. [openMINDS-MATLAB](https://github.com/openMetadataInitiative/openMINDS_MATLAB)
-5. [openMINDS-MATLAB-GUIDE](https://github.com/ehennestad/openMINDS-MATLAB-GUI)
-6. [EBRAINS_MATLAB](https://github.com/ehennestad/EBRAINS-MATLAB)
+## Workflow Steps
+
+1. [Create NANSEN project](Create-NANSEN-project)
+Use NANSEN to create a project to manage your dataset, enabling you to enter metadata and standardise data both programmatically and interactively
+
+1. [Add metadata](Add-metadata)
+Add high-level metadata using the EBRAINS Metadata Wizard and experiment-specific data using NANSEN's metadata tables
+
+1. [Convert and standardise data](Convert-and-standardise-data)
+Convert data to NWB using NANSEN. This steps lets you interactively create NWB conversion pipelines using modular file adapters and conversion plugins.
+
+1. [Organize data files in a BIDS-like manner](Organize-data-files-in-a-BIDS---like-manner)
+1. [Request dataset curation](Request-dataset-curation)
+1. [Upload data](Upload-data)
+
 
 ## Acknowledgements
 Work in progress
