@@ -1,6 +1,9 @@
 ### Prerequisites
 
-In order to upload data and metadata to EBRAINS, the [curation request](https://github.com/Neural-Systems-at-UIO/SHAREbrain/wiki/Request-dataset-curation) must be submitted and approved. Once you have received a link to a Data Sharing Collab, you can enter the **Data Sharing Collab ID** into NANSEN and start uploading the data.
+In order to upload data and metadata to EBRAINS, the [curation request](https://github.com/Neural-Systems-at-UIO/SHAREbrain/wiki/Request-dataset-curation) must be submitted and approved. Once you have received a link to a Data Sharing Collab, you can enter the **Data Sharing Collab ID** into NANSEN and start uploading data and metadata.
+
+> [!NOTE]
+> The steps below require that you have an EBRAINS account. MATLAB will redirect you to the browser for authentication (log in) in order to interact with EBRAINS Knowledge Graph and Data Buckets.
 
 ### Connecting to a Data Sharing Collab
 
