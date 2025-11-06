@@ -1,7 +1,7 @@
 In order to share your dataset and make it available via the **EBRAINS Knowledge Graph**, you need to [request](https://nettskjema.no/a/386195) **dataset curation** from the **EBRAINS Curation Services**.  
 This process ensures that your dataset meets EBRAINS quality, metadata, and ethical standards before publication.
 
-When submitting your [curation request](https://nettskjema.no/a/386195)., you will be asked to provide the following information:
+When submitting your [curation request](https://nettskjema.no/a/386195), you will be asked to provide the following information:
 
 - **Contact Person** and **Data Custodian** details (name, email, ORCID).  
 - A **150–300 word dataset summary** and a clear, jargon-light **title**.  
