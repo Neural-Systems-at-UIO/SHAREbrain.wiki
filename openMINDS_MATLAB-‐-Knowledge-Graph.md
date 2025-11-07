@@ -1,5 +1,14 @@
 # Using openMINDS MATLAB to interact with the Knowledge Graph
 
+openMINDS is a metadata framework for linked data. The framework comprises:
+* [Schema specifications](https://openminds.docs.om-i.org/en/latest/schema_specifications.html) for multiple, interlocked metadata models
+* [Instance libraries](https://openminds.docs.om-i.org/en/latest/instance_libraries.html) for serviceable, well-defined terms and constructs
+* [Supportive tooling](https://openminds.docs.om-i.org/en/latest/shared/supportive_tooling.html) for handling openMINDS in Python or MATLAB
+
+To generally learn more about the openMINDS metadata framework please go to ➡️ [ReadTheDocs](https://openminds-documentation.readthedocs.io/).
+There you can explore the openMINDS ➡️ [schema specifications](https://openminds-documentation.readthedocs.io/en/latest/schema_specifications.html), ➡️ [instance libraries](https://openminds-documentation.readthedocs.io/en/latest/instance_libraries.html), and more.
+
+
 ## Requirements
 - [openMINDS-MATLAB](https://github.com/openMetadataInitiative/openMINDS_MATLAB)
 - [EBRAINS_MATLAB](https://github.com/ehennestad/EBRAINS-MATLAB)
