@@ -1,6 +1,8 @@
-# NANSEN Github
+# About NANSEN
 
-The repository of NANSEN - Neuro ANalysis Software ENsemble can be downloaded from 
+SHAREbrain uses custom tool NANSEN - Neuro ANalysis Software ENsemble.
+
+The repository of NANSEN can be downloaded from 
 
 https://github.com/VervaekeLab/NANSEN
 
