@@ -6,7 +6,10 @@ SHAREbrain is a workflow aimed to help researchers prepare data and metadata in 
 [Poster at FENS 2025](https://drive.google.com/file/d/1gYpa-w5NxsT3-31k1xSkk0G4R6g7ENYn/view?usp=sharing)
 
 ## Workflow Diagram
-<img width="1579" alt="SHAREbrain workflow" src="https://github.com/user-attachments/assets/f1d35783-3940-4357-b240-6a302257b47d">
+<img width="1579" alt="SHAREbrain workflow" src="https://github.com/user-attachments/assets/f1d35783-3940-4357-b240-6a302257b47d" >
+
+https://github.com/user-attachments/assets/f1d35783-3940-4357-b240-6a302257b47d
+
 
 ## Workflow Steps
 
