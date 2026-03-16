@@ -7,10 +7,11 @@
 - Python 3.9 or later (Please refer to [this table](https://se.mathworks.com/support/requirements/python-compatibility.html) for an overview of versions compatible with your MATLAB release)
 
 ### Installation
-Clone this repository and run:
+- Clone this repository and run:
 ```matlab
 sharebrain_install
 ```
+- Clone [MATNWB](https://github.com/NeurodataWithoutBorders/matnwb)
 
 ### Modules
 
