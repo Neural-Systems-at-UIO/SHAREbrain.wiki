@@ -7,6 +7,7 @@
 
 1. [Requirements](GettingStarted#Requirements)
 1. [Installation](GettingStarted#Installation)
+1. [Installation](GettingStarted#Modules)
 
 # [SHAREBrain Workflow](SHAREbrain-workflow)
 
