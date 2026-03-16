@@ -10,6 +10,27 @@ SHAREbrain is a workflow aimed to help researchers prepare data and metadata in 
 
 https://github.com/user-attachments/assets/f1d35783-3940-4357-b240-6a302257b47d
 
+## Workflow Modules
+
+NANSEN to NWB
+1. [NANSEN](https://github.com/VervaekeLab/NANSEN/tree/dev) `branch: dev`
+2. [NANSEN-SHAREbrain module](https://github.com/NansenModules/SHAREbrain)
+3. [NANSEN-NWB module](https://github.com/NansenModules/NANSEN-NWB)
+
+NANSEN to openMINDS / EBRAINS
+1. [openMINDS-MATLAB](https://github.com/openMetadataInitiative/openMINDS_MATLAB)
+2. [openMINDS-KG-Sync](https://github.com/ehennestad/openminds-kg-sync)
+3. [openMINDS-MATLAB-GUIDE](https://github.com/ehennestad/openMINDS-MATLAB-GUI)
+4. [EBRAINS_MATLAB](https://github.com/ehennestad/EBRAINS-MATLAB)
+
+## Getting Started
+
+### Requirements
+- MATLAB R2022b to R2024b (R2025a and later compatibility under testing)
+  - Image Processing Toolbox (NANSEN)
+  - Statistics and Machine Learning Toolbox (NANSEN) 
+- Python 3.9 or later (Please refer to [this table](https://se.mathworks.com/support/requirements/python-compatibility.html) for an overview of versions compatible with your MATLAB release)
+
 
 ## Workflow Steps
 
@@ -28,4 +49,4 @@ Convert data to NWB using NANSEN. This steps lets you interactively create NWB c
 
 
 ## Acknowledgements
-Work in progress
+This project is funded by the University of Oslo via the Hub-Node SHAREbrain
