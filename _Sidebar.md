@@ -9,6 +9,9 @@
 1. [Installation](GettingStarted#Installation)
 1. [Modules](GettingStarted#Modules)
 
+# [Tutorials]
+* [Standardize dataset and export NWB](Tutorial-Standardize-Dataset-to-NWB)
+
 # [SHAREBrain Workflow](SHAREbrain-workflow)
 
 1. [Create NANSEN project](Create-NANSEN-project)
