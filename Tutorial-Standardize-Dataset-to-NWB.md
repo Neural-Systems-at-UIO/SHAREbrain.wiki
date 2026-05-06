@@ -7,7 +7,7 @@ This tutorial walks through a NANSEN workflow for turning the Bojarskaite 2025 e
 ## Requirements
 
 - MATLAB R2022b to R2024b.
-- NANSEN with the **Two Photon Imaging**, **NANSEN-NWB**, and **SHAREbrain** modules enabled.
+- NANSEN with the **NANSEN-NWB**, and **SHAREbrain** modules enabled.
 - Optional project context: [Neural-Systems-at-UIO/SHAREbrain](https://github.com/Neural-Systems-at-UIO/SHAREbrain).
 
 ## Downloads
