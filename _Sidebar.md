@@ -9,7 +9,7 @@
 1. [Installation](GettingStarted#Installation)
 1. [Modules](GettingStarted#Modules)
 
-# [Tutorials]
+# Tutorials
 * [Standardize dataset and export NWB](Tutorial-Standardize-Dataset-to-NWB)
 
 # [SHAREBrain Workflow](SHAREbrain-workflow)
