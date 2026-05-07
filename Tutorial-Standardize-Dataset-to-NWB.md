@@ -7,7 +7,7 @@ This tutorial walks through a NANSEN workflow for turning the Bojarskaite 2025 e
 ## Requirements
 
 - MATLAB R2022b to R2024b.
-- [SHAREbrain installed](https://github.com/Neural-Systems-at-UIO/SHAREbrain)
+- [SHAREbrain installed](https://github.com/Neural-Systems-at-UIO/SHAREbrain#installation)
 
 ## Downloads
 
