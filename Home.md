@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/f1d35783-3940-4357-b240-6a302257b47d
 ## Getting Started
 
 ### Requirements
-- MATLAB R2022b to R2024b (R2025a and later compatibility under testing)
+- MATLAB R2022b to latest
   - Image Processing Toolbox (NANSEN)
   - Statistics and Machine Learning Toolbox (NANSEN) 
 - Python 3.9 or later (Please refer to [this table](https://se.mathworks.com/support/requirements/python-compatibility.html) for an overview of versions compatible with your MATLAB release)
