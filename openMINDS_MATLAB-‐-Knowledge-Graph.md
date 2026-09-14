@@ -12,9 +12,8 @@ To generally learn more about the openMINDS metadata framework please go to âž¡ï
 
 ## Requirements
 - [openMINDS-MATLAB](https://github.com/openMetadataInitiative/openMINDS_MATLAB)
+- [openminds-kg-sync](https://github.com/ehennestad/openminds-kg-sync)
 - [EBRAINS_MATLAB](https://github.com/ehennestad/EBRAINS-MATLAB)
-- fairgraph
-- [ebrains-kg-core](https://pypi.org/project/ebrains-kg-core/)
 
 ## Installation
 - Install openMINDS_MATLAB
